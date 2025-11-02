@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope";
+}
+:root {
+  /* Colors: */
+  --primary-bg_1: #f6f6f6;
+  --outer-card-bg: #ffffff;
+  --primary-text-color: #072635;
+  --secondary-text-color: #707070;
+  --activestate_bg_1: #01f0d0;
+  --activestate_bg_2: #d8fcf7;
+  --resp-bg: #e0f3fa;
+  --temp-bg: #ffe6e9;
+  --heart-bg: #ffe6f1;
+  --border-color: #ededed;
+  --result-hover-bg: #f6f7f8;
+}
+
+body {
+  background-color: var(--primary-bg_1);
+  color: var(--primary-text-color);
+}
+
+#main {
+  width: 100%;
+  padding: 18px;
+}
+.cards {
+  background-color: var(--outer-card-bg);
+  box-shadow: 0 4px 8px var(--card-shadow);
+}
+
+.icons {
+  width: 20px;
+  height: 20px;
+}
+
+.mini-img {
+  height: 44px;
+  width: 44px;
+  object-fit: cover;
+}
+.large-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+.med-icons {
+  width: 42px;
+  height: 42px;
+}
+.bold {
+  font-weight: bold;
+}
+.fade {
+  color: var(--secondary-text-color);
+}
+.active2 {
+  background-color: var(--activestate_bg_2);
+}
